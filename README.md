@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 090 - Friday, November 27, 2026</sub>
+  <sub>Vol. 091 - Saturday, November 28, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Gemini 4 comes to Replit</strong><br><br>Replit CEO Amjad Masad invited users to try Gemini 4 on the platform, giving developers another place to evaluate Google’s model in their coding workflow.<br><br>Source: <a href="https://x.com/amasad/status/2126018746884243652">Amjad Masad</a></td>
-    <td width="50%"><strong>Faster coding leaves more room for refinement</strong><br><br>On Latent Space, Thariq Shihipar argues that AI can make software cheaper to produce and give builders more time to refine the experience. He points to short feedback loops with people as a way to direct those gains toward better products.<br><br>Source: <a href="https://www.youtube.com/watch?v=Qe9d9dWyED0">Latent Space</a></td>
+    <td width="50%"><strong>What AI labs buy when they buy training data</strong><br><br>On Latent Space, G2i founder Gabe Greenberg describes how AI labs buy coding tasks written by experienced engineers. He explains how suppliers package tasks with ways to verify the results and says some labs buy datasets that are also available to their rivals.<br><br>Source: <a href="https://www.youtube.com/watch?v=lCtMq8jegvo">Latent Space</a></td>
+    <td width="50%"><strong>A model scorecard with room for trade-offs</strong><br><br>Thariq Shihipar proposes scoring AI models across several abilities. In one informal comparison, he preferred Claude’s visual result and found Codex closer to his intent, illustrating how rankings can change with the quality a user values.<br><br>Source: <a href="https://x.com/trq212/status/2126386932989210714">Thariq Shihipar</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Services firms rethink how they deliver projects</strong><br><br>Box CEO Aaron Levie sees an opening for services firms to organize project delivery around AI agents. In his view, domain expertise remains central because it helps teams direct the work and judge whether it meets the client’s needs.<br><br>Source: <a href="https://x.com/levie/status/2125983542475894821">Aaron Levie</a></td>
-    <td width="50%"><strong>EU budget deadlock leaves Ukraine loan pending</strong><br><br>EU leaders ended their summit without agreement on the size of the bloc’s 2028–2034 budget, leaving a proposed loan for Ukraine unresolved. Leaders plan to resume talks in about three weeks.<br><br>Source: <a href="https://apnews.com/article/fd025046850b824b2e62def18408c6b6">Associated Press</a></td>
+    <td width="50%"><strong>Agent adoption puts workflows back on the drawing board</strong><br><br>Box CEO Aaron Levie argues that companies may plateau after early AI gains. Deploying agents more widely, he says, requires work on data pipelines, tool access and security, along with changes to the processes those agents support.<br><br>Source: <a href="https://x.com/levie/status/2126389098227376238">Aaron Levie</a></td>
+    <td width="50%"><strong>ITU sets digital priorities in Doha</strong><br><br>The International Telecommunication Union says 179 member states participated in its Doha conference, where governments agreed on priorities spanning AI, digital resilience, connectivity and space communications. India will host the next plenipotentiary conference in 2030.<br><br>Source: <a href="https://www.itu.int/en/mediacentre/Pages/PR-2026-11-27-PP26-closing.aspx">International Telecommunication Union</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Sulfur chemistry keeps clouds brighter for longer</strong><br><br>Researchers combined satellite observations of volcanic and industrial plumes with atmospheric models. In simulations, including the conversion of sulfur dioxide into particles prolonged cloud brightening and increased cloud reflectivity by 29% relative to simulations that omitted the process.<br><br>Source: <a href="https://www.nature.com/articles/s41561-026-02140-9">Nature Geoscience</a></td>
+    <td colspan="2"><strong>Webb spots a red dot in the early universe</strong><br><br>Astronomers identified a compact red object whose light dates to roughly 450 million years after the Big Bang. The object, CW-LRD-z10, is a candidate for the earliest known little red dot. Follow-up spectroscopy will help test whether it hosts a growing black hole.<br><br>Source: <a href="https://www.ipmu.jp/en/node/9333">Kavli IPMU</a></td>
   </tr>
 </table>
 
