@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 091 - Saturday, November 28, 2026</sub>
+  <sub>Vol. 092 - Sunday, November 29, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>What AI labs buy when they buy training data</strong><br><br>On Latent Space, G2i founder Gabe Greenberg describes how AI labs buy coding tasks written by experienced engineers. He explains how suppliers package tasks with ways to verify the results and says some labs buy datasets that are also available to their rivals.<br><br>Source: <a href="https://www.youtube.com/watch?v=lCtMq8jegvo">Latent Space</a></td>
-    <td width="50%"><strong>A model scorecard with room for trade-offs</strong><br><br>Thariq Shihipar proposes scoring AI models across several abilities. In one informal comparison, he preferred Claude’s visual result and found Codex closer to his intent, illustrating how rankings can change with the quality a user values.<br><br>Source: <a href="https://x.com/trq212/status/2126386932989210714">Thariq Shihipar</a></td>
+    <td width="50%"><strong>Clay rebuilds its sales workflow agent around code</strong><br><br>Clay’s Jeff Barg told Latent Space that the company rebuilt Sculptor around a coding-agent harness. He also described evaluating it on tasks customers attempt in Clay and making the platform’s building blocks available to outside agents.<br><br>Source: <a href="https://www.youtube.com/watch?v=qjPcaZf_plo">Latent Space</a></td>
+    <td width="50%"><strong>Image models find a role in redesigning existing apps</strong><br><br>Swyx says he has found image-generation models useful for proposing visual variations on interfaces that already exist. His account points to a concrete design task: exploring changes to layouts and assets before implementing them.<br><br>Source: <a href="https://x.com/swyx/status/2126892227586863557">Swyx</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Agent adoption puts workflows back on the drawing board</strong><br><br>Box CEO Aaron Levie argues that companies may plateau after early AI gains. Deploying agents more widely, he says, requires work on data pipelines, tool access and security, along with changes to the processes those agents support.<br><br>Source: <a href="https://x.com/levie/status/2126389098227376238">Aaron Levie</a></td>
-    <td width="50%"><strong>ITU sets digital priorities in Doha</strong><br><br>The International Telecommunication Union says 179 member states participated in its Doha conference, where governments agreed on priorities spanning AI, digital resilience, connectivity and space communications. India will host the next plenipotentiary conference in 2030.<br><br>Source: <a href="https://www.itu.int/en/mediacentre/Pages/PR-2026-11-27-PP26-closing.aspx">International Telecommunication Union</a></td>
+    <td width="50%"><strong>A software subscription model comes up for debate</strong><br><br>Peter Yang asks whether independent developers could give away the software and charge for hosting or services. His proposal reflects a question for small teams as AI lowers the effort of building simple apps: which parts of running them will customers still pay for?<br><br>Source: <a href="https://x.com/petergyang/status/2126744236087468258">Peter Yang</a></td>
+    <td width="50%"><strong>Taiwan voters reopen the door to nuclear power</strong><br><br>Taiwanese voters backed ending the policy that phased out the island’s nuclear power plants, the Associated Press reports. The referendum changes the policy direction and leaves decisions about individual reactors for later.<br><br>Source: <a href="https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Webb spots a red dot in the early universe</strong><br><br>Astronomers identified a compact red object whose light dates to roughly 450 million years after the Big Bang. The object, CW-LRD-z10, is a candidate for the earliest known little red dot. Follow-up spectroscopy will help test whether it hosts a growing black hole.<br><br>Source: <a href="https://www.ipmu.jp/en/node/9333">Kavli IPMU</a></td>
+    <td colspan="2"><strong>NASA prepares a test of crop irrigation in orbit</strong><br><br>NASA plans to send a prototype plant growth chamber to the International Space Station on Northrop Grumman’s NG-25 mission. Researchers will test how the chamber delivers water and uses its available volume in microgravity, informing growing systems for future Moon and Mars missions.<br><br>Source: <a href="https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/">NASA Science</a></td>
   </tr>
 </table>
 
