@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 092 - Sunday, November 29, 2026</sub>
+  <sub>Vol. 093 - Monday, November 30, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Clay rebuilds its sales workflow agent around code</strong><br><br>Clay’s Jeff Barg told Latent Space that the company rebuilt Sculptor around a coding-agent harness. He also described evaluating it on tasks customers attempt in Clay and making the platform’s building blocks available to outside agents.<br><br>Source: <a href="https://www.youtube.com/watch?v=qjPcaZf_plo">Latent Space</a></td>
-    <td width="50%"><strong>Image models find a role in redesigning existing apps</strong><br><br>Swyx says he has found image-generation models useful for proposing visual variations on interfaces that already exist. His account points to a concrete design task: exploring changes to layouts and assets before implementing them.<br><br>Source: <a href="https://x.com/swyx/status/2126892227586863557">Swyx</a></td>
+    <td width="50%"><strong>Rate limits reach enterprise AI workflows</strong><br><br>Y Combinator’s Garry Tan says he ran into rate limits after moving his multi-agent workflow to Gemini Neon, even with an enterprise key. His account illustrates how concurrency can constrain a deployment alongside model quality.<br><br>Source: <a href="https://x.com/garrytan/status/2127257333114036375">Garry Tan</a></td>
+    <td width="50%"><strong>AI readers change what a newsletter is for</strong><br><br>Peter Yang says he would ask an agent to digest routine news and advice, while reading personal essays himself. He notes that his more personal pieces tend to draw more email replies, a signal from his own audience.<br><br>Source: <a href="https://x.com/petergyang/status/2127235086038995064">Peter Yang</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>A software subscription model comes up for debate</strong><br><br>Peter Yang asks whether independent developers could give away the software and charge for hosting or services. His proposal reflects a question for small teams as AI lowers the effort of building simple apps: which parts of running them will customers still pay for?<br><br>Source: <a href="https://x.com/petergyang/status/2126744236087468258">Peter Yang</a></td>
-    <td width="50%"><strong>Taiwan voters reopen the door to nuclear power</strong><br><br>Taiwanese voters backed ending the policy that phased out the island’s nuclear power plants, the Associated Press reports. The referendum changes the policy direction and leaves decisions about individual reactors for later.<br><br>Source: <a href="https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767">Associated Press</a></td>
+    <td width="50%"><strong>AI can connect research across disciplines</strong><br><br>Replit CEO Amjad Masad argues that AI could accelerate discovery by combining ideas scattered across disciplines. He questions how well today’s models can challenge the underlying assumptions that define a field.<br><br>Source: <a href="https://x.com/amasad/status/2127126504438214988">Amjad Masad</a></td>
+    <td width="50%"><strong>Britain puts AI safeguards on its G20 agenda</strong><br><br>Andy Burnham called for international safeguards on AI and said Britain would seek a Manchester compact during its 2027 G20 presidency. The proposed agreement would be a goal for the November summit.<br><br>Source: <a href="https://apnews.com/article/e1aa4b628f6991283dc4cae1b7286d1a">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>NASA prepares a test of crop irrigation in orbit</strong><br><br>NASA plans to send a prototype plant growth chamber to the International Space Station on Northrop Grumman’s NG-25 mission. Researchers will test how the chamber delivers water and uses its available volume in microgravity, informing growing systems for future Moon and Mars missions.<br><br>Source: <a href="https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/">NASA Science</a></td>
+    <td colspan="2"><strong>Winds are transferring more energy into ocean currents</strong><br><br>A study combining surface-drifter observations with a deep-learning model estimated that global wind energy transfer into near-inertial currents rose by about 8% relative to the 1979–2025 mean. The authors link the rise primarily to stronger wind-stress fluctuations near the local resonant frequency.<br><br>Source: <a href="https://www.nature.com/articles/s41612-026-01605-3">npj Climate and Atmospheric Science</a></td>
   </tr>
 </table>
 
