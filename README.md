@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 094 - Tuesday, December 1, 2026</sub>
+  <sub>Vol. 095 - Wednesday, December 2, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Codex Cloud gets a push from OpenAI</strong><br><br>OpenAI’s Thibault Sottiaux says teams that set up Codex Cloud appear more productive in his experience. He offered no comparative data, but the comment signals where the Codex team sees room for growth in 2027.<br><br>Source: <a href="https://x.com/thsottiaux/status/2127630384460668973">Thibault Sottiaux</a></td>
-    <td width="50%"><strong>GBrain offers a self-hosted option</strong><br><br>Garry Tan says GBrain is open source and can be self-hosted, with a hosted service available for faster setup. Users can choose how much of the deployment they want to operate themselves.<br><br>Source: <a href="https://x.com/garrytan/status/2127642910153900324">Garry Tan</a></td>
+    <td width="50%"><strong>Amazon releases Ergo’s model weights</strong><br><br>Replit CEO Amjad Masad called attention to Amazon’s move into open-weight AI. Amazon introduced Ergo for software engineering and agent workflows, with downloadable weights under its own license.<br><br>Source: <a href="https://x.com/amasad/status/2127942418897191188">Amjad Masad</a> / <a href="https://www.aboutamazon.com/amazon-ergo">Amazon</a></td>
+    <td width="50%"><strong>DeepMind explains what it tests beyond benchmark scores</strong><br><br>On Latent Space, Melvin Johnson and Omar Sanseviero describe how Gemini’s post-training team evaluates model behavior and usability alongside benchmark performance. They also discuss using developer feedback to design evaluations that reflect real tasks.<br><br>Source: <a href="https://www.youtube.com/watch?v=RxhG9QCs7bI">Latent Space</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>A book-to-game test tracks how models spend time</strong><br><br>Every’s Dan Shipper shared an informal benchmark that asks AI models to turn a full-length book into a 3D world and storyline. His comparison visualizes where Claude and GPT spent time during the task, adding a view of the process alongside the finished output.<br><br>Source: <a href="https://x.com/danshipper/status/2127563872374796323">Dan Shipper</a></td>
-    <td width="50%"><strong>China tightens exports of advanced robots</strong><br><br>China introduced export controls on some advanced robots, including certain four-legged machines, citing national security. The move brings a growing robotics industry into the broader debate over trade in dual-use technology.<br><br>Source: <a href="https://apnews.com/article/5c50feae62b29f1343907cf921716242">Associated Press</a></td>
+    <td width="50%"><strong>Product principles give coding agents a reference point</strong><br><br>Thariq Shihipar says he uses AGENTS.md to explain a project’s goals and design principles. The document gives an agent context when it needs to make a choice the developer hasn’t specified.<br><br>Source: <a href="https://x.com/trq212/status/2127804892097994848">Thariq Shihipar</a></td>
+    <td width="50%"><strong>Xi and Kim signal closer economic ties</strong><br><br>Chinese President Xi Jinping pledged deeper economic cooperation at his summit with North Korean leader Kim Jong Un, who called China his top foreign-policy priority. The Associated Press reported that Xi did not address North Korea’s nuclear program.<br><br>Source: <a href="https://apnews.com/article/ffed5d9ba3dd258556719e7c8ae01b73">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>A fly-brain map shows wiring and its limits</strong><br><br>On Latent Space, Google researcher Viren Jain explains what a fruit-fly connectome captures: neuron shapes and the synapses linking them. Because the map largely omits neural chemistry, researchers combine it with experiments to understand how particular circuits contribute to behavior.<br><br>Source: <a href="https://www.youtube.com/watch?v=wxGF8K5Yk-0">Latent Space</a></td>
+    <td colspan="2"><strong>Neural networks screen compounds for solar cells</strong><br><br>Researchers used graph neural networks to predict optical properties from crystal structures and screened more than 438,000 insulating compounds. Their estimates identified promising trends among perovskites containing transition metals for follow-up research.<br><br>Source: <a href="https://www.nature.com/articles/s41598-026-82190-6">Scientific Reports</a></td>
   </tr>
 </table>
 
