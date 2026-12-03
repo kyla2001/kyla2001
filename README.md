@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 095 - Wednesday, December 2, 2026</sub>
+  <sub>Vol. 096 - Thursday, December 3, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Amazon releases Ergo’s model weights</strong><br><br>Replit CEO Amjad Masad called attention to Amazon’s move into open-weight AI. Amazon introduced Ergo for software engineering and agent workflows, with downloadable weights under its own license.<br><br>Source: <a href="https://x.com/amasad/status/2127942418897191188">Amjad Masad</a> / <a href="https://www.aboutamazon.com/amazon-ergo">Amazon</a></td>
-    <td width="50%"><strong>DeepMind explains what it tests beyond benchmark scores</strong><br><br>On Latent Space, Melvin Johnson and Omar Sanseviero describe how Gemini’s post-training team evaluates model behavior and usability alongside benchmark performance. They also discuss using developer feedback to design evaluations that reflect real tasks.<br><br>Source: <a href="https://www.youtube.com/watch?v=RxhG9QCs7bI">Latent Space</a></td>
+    <td width="50%"><strong>Gemini expands background tasks to 184 markets</strong><br><br>Google’s Josh Woodward says Gemini’s background task feature has reached 184 countries and territories, up from six in 15 days. The feature is free in supported markets, and Google says it hopes to extend access to Europe next.<br><br>Source: <a href="https://x.com/joshwoodward/status/2128229982975689048">Josh Woodward</a></td>
+    <td width="50%"><strong>ChatGPT Dots reaches Plus and the EU</strong><br><br>OpenAI’s Thibault Sottiaux announced that Dots is rolling out to the European Union and is included in the ChatGPT Plus plan. The expansion brings the feature to more users alongside a ChatGPT app redesign.<br><br>Source: <a href="https://x.com/thsottiaux/status/2128180097371021400">Thibault Sottiaux</a> / <a href="https://x.com/sama/status/2128248766792618217">Sam Altman</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Product principles give coding agents a reference point</strong><br><br>Thariq Shihipar says he uses AGENTS.md to explain a project’s goals and design principles. The document gives an agent context when it needs to make a choice the developer hasn’t specified.<br><br>Source: <a href="https://x.com/trq212/status/2127804892097994848">Thariq Shihipar</a></td>
-    <td width="50%"><strong>Xi and Kim signal closer economic ties</strong><br><br>Chinese President Xi Jinping pledged deeper economic cooperation at his summit with North Korean leader Kim Jong Un, who called China his top foreign-policy priority. The Associated Press reported that Xi did not address North Korea’s nuclear program.<br><br>Source: <a href="https://apnews.com/article/ffed5d9ba3dd258556719e7c8ae01b73">Associated Press</a></td>
+    <td width="50%"><strong>Claude comes to customer data centers</strong><br><br>Anthropic says organizations in approved geographies can run Claude on premises through AWS AI Factories. AWS builds and operates the infrastructure, while prompts and outputs stay in the customer’s data center.<br><br>Source: <a href="https://x.com/claudeai/status/2128280613883162826">Claude</a></td>
+    <td width="50%"><strong>US energy permitting bill heads for signature</strong><br><br>President Donald Trump was set to sign a bill aimed at speeding approval of energy projects, the Associated Press reported. The measure directs regulators to require new data centers to plan how they will cover additional electricity demand or build their own power supply.<br><br>Source: <a href="https://apnews.com/article/e36c563b6bb8bdb4d8a090db4729a2bc">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Neural networks screen compounds for solar cells</strong><br><br>Researchers used graph neural networks to predict optical properties from crystal structures and screened more than 438,000 insulating compounds. Their estimates identified promising trends among perovskites containing transition metals for follow-up research.<br><br>Source: <a href="https://www.nature.com/articles/s41598-026-82190-6">Scientific Reports</a></td>
+    <td colspan="2"><strong>A new dataset maps future electricity demand hour by hour</strong><br><br>Researchers published Sup3rLoad, a dataset that projects hourly electricity demand across the contiguous United States under different weather and electrification scenarios. It gives grid planners a way to test how changes in both factors could reshape demand peaks.<br><br>Source: <a href="https://www.nature.com/articles/s41597-026-08915-4">Scientific Data</a></td>
   </tr>
 </table>
 
