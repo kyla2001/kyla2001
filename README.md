@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 096 - Thursday, December 3, 2026</sub>
+  <sub>Vol. 097 - Friday, December 4, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Gemini expands background tasks to 184 markets</strong><br><br>Google’s Josh Woodward says Gemini’s background task feature has reached 184 countries and territories, up from six in 15 days. The feature is free in supported markets, and Google says it hopes to extend access to Europe next.<br><br>Source: <a href="https://x.com/joshwoodward/status/2128229982975689048">Josh Woodward</a></td>
-    <td width="50%"><strong>ChatGPT Dots reaches Plus and the EU</strong><br><br>OpenAI’s Thibault Sottiaux announced that Dots is rolling out to the European Union and is included in the ChatGPT Plus plan. The expansion brings the feature to more users alongside a ChatGPT app redesign.<br><br>Source: <a href="https://x.com/thsottiaux/status/2128180097371021400">Thibault Sottiaux</a> / <a href="https://x.com/sama/status/2128248766792618217">Sam Altman</a></td>
+    <td width="50%"><strong>Google Labs opens a canvas for game makers</strong><br><br>Pillowfort, an experimental tool from Google Labs, turns ideas or sketches into playable 2D and 3D games. Creators can edit and remix what the tool produces, then export the result.<br><br>Source: <a href="https://x.com/GoogleLabs/status/2128554301614420249">Google Labs</a> / <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">Google announcement</a></td>
+    <td width="50%"><strong>Grok Bot brings coding handoffs into Slack</strong><br><br>In a Latent Space interview, the Grok Bot team describes how workplace bots can coordinate a requested code change in Slack and return a pull request for review. The guests also discuss evaluating the same reusable skill across different models.<br><br>Source: <a href="https://www.youtube.com/watch?v=v5IJwVnTxzg">Latent Space</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Claude comes to customer data centers</strong><br><br>Anthropic says organizations in approved geographies can run Claude on premises through AWS AI Factories. AWS builds and operates the infrastructure, while prompts and outputs stay in the customer’s data center.<br><br>Source: <a href="https://x.com/claudeai/status/2128280613883162826">Claude</a></td>
-    <td width="50%"><strong>US energy permitting bill heads for signature</strong><br><br>President Donald Trump was set to sign a bill aimed at speeding approval of energy projects, the Associated Press reported. The measure directs regulators to require new data centers to plan how they will cover additional electricity demand or build their own power supply.<br><br>Source: <a href="https://apnews.com/article/e36c563b6bb8bdb4d8a090db4729a2bc">Associated Press</a></td>
+    <td width="50%"><strong>Replit says post-quantum encryption is now a default</strong><br><br>Replit CEO Amjad Masad announced that apps hosted on the platform now get post-quantum encryption by default. The rollout makes quantum-resistant cryptography part of the hosting service.<br><br>Source: <a href="https://x.com/amasad/status/2128710373033619560">Amjad Masad</a></td>
+    <td width="50%"><strong>UN succession remains unresolved as deadline nears</strong><br><br>The UN Security Council has yet to agree on a successor to António Guterres, whose term ends December 31. The Associated Press reports that eight candidates are in contention for the term scheduled to begin January 1.<br><br>Source: <a href="https://apnews.com/article/b842a4f55059c60a5853507c109ad259">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>A new dataset maps future electricity demand hour by hour</strong><br><br>Researchers published Sup3rLoad, a dataset that projects hourly electricity demand across the contiguous United States under different weather and electrification scenarios. It gives grid planners a way to test how changes in both factors could reshape demand peaks.<br><br>Source: <a href="https://www.nature.com/articles/s41597-026-08915-4">Scientific Data</a></td>
+    <td colspan="2"><strong>A millisecond pulsar turns up in a stretched orbit</strong><br><br>Astronomers report that PSR J0653+0443, a rapidly spinning pulsar, orbits another neutron star on a highly elongated path. The discovery gives researchers an unusual system for testing how pairs of neutron stars form.<br><br>Source: <a href="https://www.nature.com/articles/s41567-026-03535-6">Nature Physics</a></td>
   </tr>
 </table>
 
