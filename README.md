@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 097 - Friday, December 4, 2026</sub>
+  <sub>Vol. 098 - Saturday, December 5, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Google Labs opens a canvas for game makers</strong><br><br>Pillowfort, an experimental tool from Google Labs, turns ideas or sketches into playable 2D and 3D games. Creators can edit and remix what the tool produces, then export the result.<br><br>Source: <a href="https://x.com/GoogleLabs/status/2128554301614420249">Google Labs</a> / <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">Google announcement</a></td>
-    <td width="50%"><strong>Grok Bot brings coding handoffs into Slack</strong><br><br>In a Latent Space interview, the Grok Bot team describes how workplace bots can coordinate a requested code change in Slack and return a pull request for review. The guests also discuss evaluating the same reusable skill across different models.<br><br>Source: <a href="https://www.youtube.com/watch?v=v5IJwVnTxzg">Latent Space</a></td>
+    <td width="50%"><strong>Google continues opening the Project Genie waitlist</strong><br><br>Google Labs says Project Genie is available to Google AI Ultra subscribers and that more Google AI Pro members are being admitted from its waitlist. The tool lets users create and explore interactive worlds, including with the Genie 4 model.<br><br>Source: <a href="https://x.com/GoogleLabs/status/2128938416318677249">Google Labs</a></td>
+    <td width="50%"><strong>Ode makes the case for engineers embedded with customers</strong><br><br>On Latent Space, Eddie Siegel and Hugh Wimberly discuss building Ode with Anthropic. The interview looks at why putting engineers alongside customers can help turn model capabilities into workflows that fit how a business operates.<br><br>Source: <a href="https://www.youtube.com/watch?v=KpqDOP3YoTo">Latent Space</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Replit says post-quantum encryption is now a default</strong><br><br>Replit CEO Amjad Masad announced that apps hosted on the platform now get post-quantum encryption by default. The rollout makes quantum-resistant cryptography part of the hosting service.<br><br>Source: <a href="https://x.com/amasad/status/2128710373033619560">Amjad Masad</a></td>
-    <td width="50%"><strong>UN succession remains unresolved as deadline nears</strong><br><br>The UN Security Council has yet to agree on a successor to António Guterres, whose term ends December 31. The Associated Press reports that eight candidates are in contention for the term scheduled to begin January 1.<br><br>Source: <a href="https://apnews.com/article/b842a4f55059c60a5853507c109ad259">Associated Press</a></td>
+    <td width="50%"><strong>Cloud agents meet the friction of everyday work</strong><br><br>Peter Yang says cloud-based agent sessions are useful for coding but can add friction to other tasks. He points to sites that require an active browser login and video projects that would require uploading gigabytes of files.<br><br>Source: <a href="https://x.com/petergyang/status/2128900038587998660">Peter Yang</a></td>
+    <td width="50%"><strong>Plastics treaty talks remain divided over production limits</strong><br><br>The chair of the global plastics treaty negotiations is seeking common ground as countries remain divided over whether to cap plastic production. The dispute has held up a deal since talks in South Korea adjourned without agreement in 2024.<br><br>Source: <a href="https://apnews.com/article/1904ff2e66de76f9661b6e36afc9ff0a">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>A millisecond pulsar turns up in a stretched orbit</strong><br><br>Astronomers report that PSR J0653+0443, a rapidly spinning pulsar, orbits another neutron star on a highly elongated path. The discovery gives researchers an unusual system for testing how pairs of neutron stars form.<br><br>Source: <a href="https://www.nature.com/articles/s41567-026-03535-6">Nature Physics</a></td>
+    <td colspan="2"><strong>Soil moisture swings are projected to grow more frequent</strong><br><br>A study of daily soil moisture estimates projects more rapid shifts between dry and wet conditions, especially in monsoon regions. Under its high-emissions scenario, dry-to-wet swings are projected to become 50% more frequent and wet-to-dry swings 30% more frequent by 2070–2099.<br><br>Source: <a href="https://www.nature.com/articles/s41558-026-02819-2">Nature Climate Change</a></td>
   </tr>
 </table>
 
