@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 099 - Sunday, December 6, 2026</sub>
+  <sub>Vol. 100 - Monday, December 7, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Gemini’s iPhone chat gets a leaner rewrite</strong><br><br>Google’s Josh Woodward says a rewrite cut the Gemini iOS chat controller from 64,000 to 6,000 lines. He reports faster message loading, smoother animations and more precise layouts, with similar rewrites underway elsewhere in the app.<br><br>Source: <a href="https://x.com/joshwoodward/status/2129386299610267982">Josh Woodward</a></td>
-    <td width="50%"><strong>Basecamp’s Jason Fried makes the case for product limits</strong><br><br>On AI &amp; I, Basecamp CEO Jason Fried discusses how AI makes it easier to add features. He argues that a clear product vision still matters when teams can turn more ideas into working software.<br><br>Source: <a href="https://www.youtube.com/watch?v=8EVMh017XPk">AI &amp; I by Every</a></td>
+    <td width="50%"><strong>Anything winds down its app builder</strong><br><br>Anything plans to disable its editor on December 11 and end hosting on January 4, according to TechCrunch. Replit CEO Amjad Masad welcomed users moving to his platform, and Anything also offers project exports.<br><br>Source: <a href="https://x.com/amasad/status/2129772254515143085">Amjad Masad</a> / <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">TechCrunch</a></td>
+    <td width="50%"><strong>Vercel Board coordinates agents across environments</strong><br><br>Vercel CEO Guillermo Rauch says Board can coordinate work across local, cloud and hybrid setups. It is designed to work with different models and agent runtimes, so teams can use it with tools they already have.<br><br>Source: <a href="https://x.com/rauchg/status/2129681590657888542">Guillermo Rauch</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>X posts become a source for AI agents</strong><br><br>Vercel CEO Guillermo Rauch highlighted using X’s Model Context Protocol integration to give agents access to current posts. The integration gives an agent material to consult when answering questions about an unfolding discussion.<br><br>Source: <a href="https://x.com/rauchg/status/2129347953827668189">Guillermo Rauch</a></td>
-    <td width="50%"><strong>Ecuador arrests former Chilean officer in dictatorship-era case</strong><br><br>Ecuador arrested a retired Chilean police major in connection with killings dating to 1973. Ecuador’s interior minister said extradition proceedings were underway after a Chilean appeals court upheld a 15-year sentence for aggravated homicide.<br><br>Source: <a href="https://apnews.com/article/6d7f2e138ac03b5578136b04647161a4">Associated Press</a></td>
+    <td width="50%"><strong>AI engineering makes the case for a systems approach</strong><br><br>In a talk at AI Engineer Sydney, Swyx argued that AI engineering needs a systems approach grounded in lessons from machine-learning engineering. The talk shifts attention from individual model launches to the systems that put models to work.<br><br>Source: <a href="https://x.com/swyx/status/2129719320594812968">Swyx</a></td>
+    <td width="50%"><strong>UN appeals for $37 billion in humanitarian aid</strong><br><br>The United Nations says its agencies and partner organizations need $37 billion in 2027 to respond to humanitarian crises worldwide. The appeal covers needs in the Middle East, Sudan and Ukraine, among other regions.<br><br>Source: <a href="https://apnews.com/article/df5392c63844cf4a093c9cecbf2b07aa">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Gaia’s new catalogue maps two billion stars</strong><br><br>The European Space Agency released Gaia Data Release 4, drawing on 66 months of observations. It records positions, distances and motions for about two billion stars and includes more than 2,000 giant exoplanet candidates for follow-up.<br><br>Source: <a href="https://www.esa.int/media/about-us/directorates/science/gaia/gaia-data-release-in-numbers">European Space Agency</a></td>
+    <td colspan="2"><strong>A NeurIPS preview traces the year’s research</strong><br><br>Latent Space and the alphaXiv team reviewed research ahead of NeurIPS 2026. The guests discussed papers on supervised fine-tuning with sampling and recursive language models, along with how they chose studies for their top-100 list.<br><br>Source: <a href="https://www.youtube.com/watch?v=w-qJVSKI0zk">Latent Space</a></td>
   </tr>
 </table>
 
