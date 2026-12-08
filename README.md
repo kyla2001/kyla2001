@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 100 - Monday, December 7, 2026</sub>
+  <sub>Vol. 101 - Tuesday, December 8, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Anything winds down its app builder</strong><br><br>Anything plans to disable its editor on December 11 and end hosting on January 4, according to TechCrunch. Replit CEO Amjad Masad welcomed users moving to his platform, and Anything also offers project exports.<br><br>Source: <a href="https://x.com/amasad/status/2129772254515143085">Amjad Masad</a> / <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">TechCrunch</a></td>
-    <td width="50%"><strong>Vercel Board coordinates agents across environments</strong><br><br>Vercel CEO Guillermo Rauch says Board can coordinate work across local, cloud and hybrid setups. It is designed to work with different models and agent runtimes, so teams can use it with tools they already have.<br><br>Source: <a href="https://x.com/rauchg/status/2129681590657888542">Guillermo Rauch</a></td>
+    <td width="50%"><strong>Google Labs adds three video formats to Pomelli</strong><br><br>Pomelli can now turn existing photos and clips into multi-scene promotions, highlight reels and product demos. Google says the tool uses a business’s colors and fonts to style the videos.<br><br>Source: <a href="https://x.com/GoogleLabs/status/2129999575306187070">Google Labs</a> / <a href="https://x.com/joshwoodward/status/2130022205451026576">Josh Woodward</a></td>
+    <td width="50%"><strong>ryOS lands on the App Store</strong><br><br>Creator Ryo Lu announced that ryOS is available on the App Store and highlighted its support for iPhone and iPad. The release brings the project’s dense, desktop-style interface to smaller screens.<br><br>Source: <a href="https://x.com/ryolu_/status/2129983077518922230">Ryo Lu</a> / <a href="https://x.com/ryolu_/status/2129983303457579247">Device support</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>AI engineering makes the case for a systems approach</strong><br><br>In a talk at AI Engineer Sydney, Swyx argued that AI engineering needs a systems approach grounded in lessons from machine-learning engineering. The talk shifts attention from individual model launches to the systems that put models to work.<br><br>Source: <a href="https://x.com/swyx/status/2129719320594812968">Swyx</a></td>
-    <td width="50%"><strong>UN appeals for $37 billion in humanitarian aid</strong><br><br>The United Nations says its agencies and partner organizations need $37 billion in 2027 to respond to humanitarian crises worldwide. The appeal covers needs in the Middle East, Sudan and Ukraine, among other regions.<br><br>Source: <a href="https://apnews.com/article/df5392c63844cf4a093c9cecbf2b07aa">Associated Press</a></td>
+    <td width="50%"><strong>Enterprise agents raise the stakes for stale information</strong><br><br>Box CEO Aaron Levie argues that AI agents make it more important to keep company information current and govern how it is accessed. An agent can reuse the same source across many tasks, magnifying the effects of an outdated document.<br><br>Source: <a href="https://x.com/levie/status/2130181274728046692">Aaron Levie</a></td>
+    <td width="50%"><strong>Kenyan court voids US health funding deal</strong><br><br>Kenya’s High Court ruled that the $2.45 billion health agreement with the United States violated the country’s constitution. The two governments signed the agreement in December 2025, with the US committing $1.6 billion and Kenya $850 million.<br><br>Source: <a href="https://apnews.com/article/5a425c813ff3891261a349809506328f">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>A NeurIPS preview traces the year’s research</strong><br><br>Latent Space and the alphaXiv team reviewed research ahead of NeurIPS 2026. The guests discussed papers on supervised fine-tuning with sampling and recursive language models, along with how they chose studies for their top-100 list.<br><br>Source: <a href="https://www.youtube.com/watch?v=w-qJVSKI0zk">Latent Space</a></td>
+    <td colspan="2"><strong>A photonic chip keeps its light pattern stable for more than 100 hours</strong><br><br>Researchers built a lithium tantalate optical phased array to address gradual shifts that can distort its light pattern. In their test, the main beam maintained an 8.8-decibel advantage over the sidelobes for more than 100 hours.<br><br>Source: <a href="https://www.nature.com/articles/s41467-026-79972-x">Nature Communications</a></td>
   </tr>
 </table>
 
