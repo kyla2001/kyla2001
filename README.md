@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 101 - Tuesday, December 8, 2026</sub>
+  <sub>Vol. 102 - Wednesday, December 9, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Google Labs adds three video formats to Pomelli</strong><br><br>Pomelli can now turn existing photos and clips into multi-scene promotions, highlight reels and product demos. Google says the tool uses a business’s colors and fonts to style the videos.<br><br>Source: <a href="https://x.com/GoogleLabs/status/2129999575306187070">Google Labs</a> / <a href="https://x.com/joshwoodward/status/2130022205451026576">Josh Woodward</a></td>
-    <td width="50%"><strong>ryOS lands on the App Store</strong><br><br>Creator Ryo Lu announced that ryOS is available on the App Store and highlighted its support for iPhone and iPad. The release brings the project’s dense, desktop-style interface to smaller screens.<br><br>Source: <a href="https://x.com/ryolu_/status/2129983077518922230">Ryo Lu</a> / <a href="https://x.com/ryolu_/status/2129983303457579247">Device support</a></td>
+    <td width="50%"><strong>Nano Banana 3 brings layer editing to Google Flow</strong><br><br>Google is rolling out Nano Banana 3 in Flow. Its new web editor lets creators separate subjects, backgrounds and text into editable layers, and the model can export images with transparent backgrounds.<br><br>Source: <a href="https://x.com/joshwoodward/status/2130413153288876277">Josh Woodward</a> / <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/">Google</a></td>
+    <td width="50%"><strong>Apify makes the case for agents buying API calls</strong><br><br>On Latent Space, Apify CEO Jan Čurn discusses how agents might pay for services they need to finish a task. He says Apify’s marketplace offers about 100,000 tools through a single API key.<br><br>Source: <a href="https://www.youtube.com/watch?v=RgKcyG61-3Y">Latent Space</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Enterprise agents raise the stakes for stale information</strong><br><br>Box CEO Aaron Levie argues that AI agents make it more important to keep company information current and govern how it is accessed. An agent can reuse the same source across many tasks, magnifying the effects of an outdated document.<br><br>Source: <a href="https://x.com/levie/status/2130181274728046692">Aaron Levie</a></td>
-    <td width="50%"><strong>Kenyan court voids US health funding deal</strong><br><br>Kenya’s High Court ruled that the $2.45 billion health agreement with the United States violated the country’s constitution. The two governments signed the agreement in December 2025, with the US committing $1.6 billion and Kenya $850 million.<br><br>Source: <a href="https://apnews.com/article/5a425c813ff3891261a349809506328f">Associated Press</a></td>
+    <td width="50%"><strong>Reusable skills give agents a place to keep feedback</strong><br><br>Garry Tan describes asking his agents to record useful corrections in skill files. The files turn feedback from one task into instructions the agent can consult on later runs.<br><br>Source: <a href="https://x.com/garrytan/status/2130360804856004849">Garry Tan</a></td>
+    <td width="50%"><strong>Vietnam says US trade talks have concluded</strong><br><br>Vietnamese state media said Hanoi and Washington had finished trade negotiations and would announce the results soon. The announcement came ahead of Vietnamese President To Lam’s planned trip to the G20 summit in Florida.<br><br>Source: <a href="https://apnews.com/article/a09eea90e676ed70409214d111648347">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>A photonic chip keeps its light pattern stable for more than 100 hours</strong><br><br>Researchers built a lithium tantalate optical phased array to address gradual shifts that can distort its light pattern. In their test, the main beam maintained an 8.8-decibel advantage over the sidelobes for more than 100 hours.<br><br>Source: <a href="https://www.nature.com/articles/s41467-026-79972-x">Nature Communications</a></td>
+    <td colspan="2"><strong>A weaker Atlantic current may leave most of Europe warmer than before industrialization</strong><br><br>Climate simulations suggest that a weakening Atlantic overturning circulation is unlikely to cool most of Europe below preindustrial temperatures by the end of the century. The study evaluates the current’s cooling influence together with the background effects of global warming.<br><br>Source: <a href="https://www.nature.com/articles/s41586-026-11361-2">Nature</a></td>
   </tr>
 </table>
 
