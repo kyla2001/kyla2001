@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 102 - Wednesday, December 9, 2026</sub>
+  <sub>Vol. 103 - Thursday, December 10, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Nano Banana 3 brings layer editing to Google Flow</strong><br><br>Google is rolling out Nano Banana 3 in Flow. Its new web editor lets creators separate subjects, backgrounds and text into editable layers, and the model can export images with transparent backgrounds.<br><br>Source: <a href="https://x.com/joshwoodward/status/2130413153288876277">Josh Woodward</a> / <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/">Google</a></td>
-    <td width="50%"><strong>Apify makes the case for agents buying API calls</strong><br><br>On Latent Space, Apify CEO Jan Čurn discusses how agents might pay for services they need to finish a task. He says Apify’s marketplace offers about 100,000 tools through a single API key.<br><br>Source: <a href="https://www.youtube.com/watch?v=RgKcyG61-3Y">Latent Space</a></td>
+    <td width="50%"><strong>Claude lets long-running tools work in the background</strong><br><br>Anthropic made asynchronous tool calls generally available in the Messages API. Claude can draft release notes while an independent test suite runs, then use the results when they arrive.<br><br>Source: <a href="https://claude.com/resources/articles/async-tools">Claude Blog</a></td>
+    <td width="50%"><strong>Vercel gives job seekers and teen builders AI credits</strong><br><br>Vercel CEO Guillermo Rauch announced $300,000 in AI Gateway and v0 credits for DearCC, which helps young job seekers. Vercel will also offer free AI Gateway Token Pass subscriptions to Hack Club members.<br><br>Source: <a href="https://x.com/rauchg/status/2130788550509830350">Guillermo Rauch</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Reusable skills give agents a place to keep feedback</strong><br><br>Garry Tan describes asking his agents to record useful corrections in skill files. The files turn feedback from one task into instructions the agent can consult on later runs.<br><br>Source: <a href="https://x.com/garrytan/status/2130360804856004849">Garry Tan</a></td>
-    <td width="50%"><strong>Vietnam says US trade talks have concluded</strong><br><br>Vietnamese state media said Hanoi and Washington had finished trade negotiations and would announce the results soon. The announcement came ahead of Vietnamese President To Lam’s planned trip to the G20 summit in Florida.<br><br>Source: <a href="https://apnews.com/article/a09eea90e676ed70409214d111648347">Associated Press</a></td>
+    <td width="50%"><strong>TIME names Anthropic’s Dario Amodei Person of the Year</strong><br><br>TIME chose the Anthropic co-founder and CEO as its 2026 Person of the Year. Its profile traces Amodei’s path from early language-model research to leading a company at the center of debates over AI governance.<br><br>Source: <a href="https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/">TIME</a></td>
+    <td width="50%"><strong>Britain narrows its shortage list for overseas hiring</strong><br><br>The UK Home Office announced the removal of 32 occupations from the shortage list used to recruit overseas for jobs below degree level. The government says 28 occupations remain eligible.<br><br>Source: <a href="https://www.gov.uk/government/news/overseas-recruitment-tightened-as-government-restores-fairness-to-migration-system">UK Home Office</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>A weaker Atlantic current may leave most of Europe warmer than before industrialization</strong><br><br>Climate simulations suggest that a weakening Atlantic overturning circulation is unlikely to cool most of Europe below preindustrial temperatures by the end of the century. The study evaluates the current’s cooling influence together with the background effects of global warming.<br><br>Source: <a href="https://www.nature.com/articles/s41586-026-11361-2">Nature</a></td>
+    <td colspan="2"><strong>Biochar simulations show small global changes but larger regional shifts</strong><br><br>In a single Earth-system model, changes in soil properties linked to biochar lowered the average annual hottest-day temperature over land. Dry spells lengthened in some regions, and the study could not separate the effects of biochar from natural variability with one simulation per scenario.<br><br>Source: <a href="https://esd.copernicus.org/articles/17/1929/2026/esd-17-1929-2026.pdf">Earth System Dynamics</a></td>
   </tr>
 </table>
 
