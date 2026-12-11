@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 103 - Thursday, December 10, 2026</sub>
+  <sub>Vol. 104 - Friday, December 11, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Claude lets long-running tools work in the background</strong><br><br>Anthropic made asynchronous tool calls generally available in the Messages API. Claude can draft release notes while an independent test suite runs, then use the results when they arrive.<br><br>Source: <a href="https://claude.com/resources/articles/async-tools">Claude Blog</a></td>
-    <td width="50%"><strong>Vercel gives job seekers and teen builders AI credits</strong><br><br>Vercel CEO Guillermo Rauch announced $300,000 in AI Gateway and v0 credits for DearCC, which helps young job seekers. Vercel will also offer free AI Gateway Token Pass subscriptions to Hack Club members.<br><br>Source: <a href="https://x.com/rauchg/status/2130788550509830350">Guillermo Rauch</a></td>
+    <td width="50%"><strong>Claude Duet drops its waitlist</strong><br><br>Anthropic opened its proactive work agent to eligible paid plans in more than 150 countries. The standalone app can check connected tools such as email and calendars and prepare drafts for users to review.<br><br>Source: <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">Claude Blog</a></td>
+    <td width="50%"><strong>Google’s Gemini glasses bring live translation to eyewear</strong><br><br>Google’s smart glasses went on sale Thursday. The company says the frames weigh about 41 grams, last up to nine hours and translate speech across more than 70 languages.<br><br>Source: <a href="https://x.com/joshwoodward/status/2131074439009947711">Josh Woodward</a> / <a href="https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/">Google</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>TIME names Anthropic’s Dario Amodei Person of the Year</strong><br><br>TIME chose the Anthropic co-founder and CEO as its 2026 Person of the Year. Its profile traces Amodei’s path from early language-model research to leading a company at the center of debates over AI governance.<br><br>Source: <a href="https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/">TIME</a></td>
-    <td width="50%"><strong>Britain narrows its shortage list for overseas hiring</strong><br><br>The UK Home Office announced the removal of 32 occupations from the shortage list used to recruit overseas for jobs below degree level. The government says 28 occupations remain eligible.<br><br>Source: <a href="https://www.gov.uk/government/news/overseas-recruitment-tightened-as-government-restores-fairness-to-migration-system">UK Home Office</a></td>
+    <td width="50%"><strong>Replit’s CEO calls for public access to base AI models</strong><br><br>Amjad Masad argued that base models trained on public data should be publicly available. Under his proposal, companies could keep models private when they further train them on proprietary data or environments.<br><br>Source: <a href="https://x.com/amasad/status/2131273343470915880">Amjad Masad</a></td>
+    <td width="50%"><strong>China confirms Xi’s G20 trip as trade truce remains open</strong><br><br>Beijing confirmed that Xi Jinping will attend next week’s G20 summit in Florida. China declined to confirm an extension of the U.S. trade truce, which President Donald Trump said would be renewed before its January 10 expiration.<br><br>Source: <a href="https://apnews.com/article/94e8982d64faf43f20c6ef1e95e9efc1">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Biochar simulations show small global changes but larger regional shifts</strong><br><br>In a single Earth-system model, changes in soil properties linked to biochar lowered the average annual hottest-day temperature over land. Dry spells lengthened in some regions, and the study could not separate the effects of biochar from natural variability with one simulation per scenario.<br><br>Source: <a href="https://esd.copernicus.org/articles/17/1929/2026/esd-17-1929-2026.pdf">Earth System Dynamics</a></td>
+    <td colspan="2"><strong>Starlight and gravitational waves sharpen the picture of white dwarf pairs</strong><br><br>A preprint tested a joint analysis of simulated light curves and gravitational-wave signals from four known white dwarf binaries. Combining the signals improved estimates of distance and chirp mass for all four, suggesting a way to get more from future LISA observations.<br><br>Source: <a href="https://arxiv.org/abs/2612.16870">arXiv</a></td>
   </tr>
 </table>
 
