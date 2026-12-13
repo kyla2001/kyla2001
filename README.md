@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 105 - Saturday, December 12, 2026</sub>
+  <sub>Vol. 106 - Sunday, December 13, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>OpenAI rolls out GPT-6.3 Astra with higher usage limits</strong><br><br>The new flagship is rolling out in ChatGPT and Codex and is available in the API. OpenAI says Plus, Pro, and Business users get three times the Astra usage of GPT-6.2 on the same plan.<br><br>Source: <a href="https://x.com/thsottiaux/status/2131494304573215049">Thibault Sottiaux</a> / <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a></td>
-    <td width="50%"><strong>Lovable explains how it tests AI-built apps</strong><br><br>On Latent Space, Lovable CTO Fabian Hedin discusses the challenge of comparing agent outputs that all compile. He also explains how Drafts lets users explore several directions for the same project.<br><br>Source: <a href="https://latent.space/p/lovable/">Latent Space</a></td>
+    <td width="50%"><strong>Cognition’s CEO recounts Devin’s first two years</strong><br><br>On No Priors, Scott Wu says Cognition went from its first dollar of revenue in September 2024 to a $1 billion annualized run rate in just under two years. He discusses what the company learned while building its coding agent.<br><br>Source: <a href="https://www.youtube.com/watch?v=K-7ml6dpVJo">No Priors</a></td>
+    <td width="50%"><strong>Sun Moon Lake gets a real-time browser recreation</strong><br><br>Designer Ryo Lu shared a WebGPU scene inspired by Taiwan’s Sun Moon Lake. He says he built it with GPT-6.3 Astra, and viewers can change the weather and hear the scene as it runs.<br><br>Source: <a href="https://x.com/ryolu_/status/2131953317786083708">Ryo Lu</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Google Labs opens Project Genie streams to signed-in viewers</strong><br><br>Google Labs says viewers can join a live session and help steer the generated world without an invite or paid subscription. Hosting a stream is available to Google AI Ultra subscribers.<br><br>Source: <a href="https://x.com/GoogleLabs/status/2131529602875174973">Google Labs</a></td>
-    <td width="50%"><strong>Brazil’s fiscal package puts a new levy on big tech</strong><br><br>Brazil’s Congress approved spending restraints as part of President Luiz Inácio Lula da Silva’s fiscal package. A separate revenue bill sent to Lula includes a 5% levy on large technology companies’ gross revenue.<br><br>Source: <a href="https://apnews.com/article/brazil-economy-markets-d9a2a06bfcf34df5585f93ddc763c89b">Associated Press</a></td>
+    <td width="50%"><strong>Canada and India wrap up free-trade talks</strong><br><br>Prime Ministers Mark Carney and Narendra Modi announced the conclusion of negotiations on a comprehensive trade agreement during Modi’s visit to Ottawa.<br><br>Source: <a href="https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister">Prime Minister of Canada</a></td>
+    <td width="50%"><strong>Geminid meteors reach their peak overnight</strong><br><br>NASA highlighted the annual Geminid shower, expected to peak overnight December 13–14. The meteors come from debris associated with asteroid 3200 Phaethon.<br><br>Source: <a href="https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/">NASA</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Bennu samples reveal phosphate chains</strong><br><br>Researchers found evidence of short phosphate chains in asteroid material returned by OSIRIS-REx. The finding gives scientists a new clue to where compounds involved in prebiotic chemistry can form.<br><br>Source: <a href="https://doi.org/10.1038/s41550-026-03037-8">Nature Astronomy</a></td>
+    <td colspan="2"><strong>Restoring temperate rainforest could lower flood peaks</strong><br><br>A University of Leeds team modeled a river catchment in England’s Lake District. In its full-restoration scenario, peak river flow fell by up to 40%, with mosses and other vegetation intercepting more rainfall.<br><br>Source: <a href="https://www.leeds.ac.uk/news/article/6066/britains-lost-rainforests-could-dramatically-reduce-flooding">University of Leeds</a></td>
   </tr>
 </table>
 
