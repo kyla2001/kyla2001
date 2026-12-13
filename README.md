@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 104 - Friday, December 11, 2026</sub>
+  <sub>Vol. 105 - Saturday, December 12, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Claude Duet drops its waitlist</strong><br><br>Anthropic opened its proactive work agent to eligible paid plans in more than 150 countries. The standalone app can check connected tools such as email and calendars and prepare drafts for users to review.<br><br>Source: <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">Claude Blog</a></td>
-    <td width="50%"><strong>Google’s Gemini glasses bring live translation to eyewear</strong><br><br>Google’s smart glasses went on sale Thursday. The company says the frames weigh about 41 grams, last up to nine hours and translate speech across more than 70 languages.<br><br>Source: <a href="https://x.com/joshwoodward/status/2131074439009947711">Josh Woodward</a> / <a href="https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/">Google</a></td>
+    <td width="50%"><strong>OpenAI rolls out GPT-6.3 Astra with higher usage limits</strong><br><br>The new flagship is rolling out in ChatGPT and Codex and is available in the API. OpenAI says Plus, Pro, and Business users get three times the Astra usage of GPT-6.2 on the same plan.<br><br>Source: <a href="https://x.com/thsottiaux/status/2131494304573215049">Thibault Sottiaux</a> / <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a></td>
+    <td width="50%"><strong>Lovable explains how it tests AI-built apps</strong><br><br>On Latent Space, Lovable CTO Fabian Hedin discusses the challenge of comparing agent outputs that all compile. He also explains how Drafts lets users explore several directions for the same project.<br><br>Source: <a href="https://latent.space/p/lovable/">Latent Space</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Replit’s CEO calls for public access to base AI models</strong><br><br>Amjad Masad argued that base models trained on public data should be publicly available. Under his proposal, companies could keep models private when they further train them on proprietary data or environments.<br><br>Source: <a href="https://x.com/amasad/status/2131273343470915880">Amjad Masad</a></td>
-    <td width="50%"><strong>China confirms Xi’s G20 trip as trade truce remains open</strong><br><br>Beijing confirmed that Xi Jinping will attend next week’s G20 summit in Florida. China declined to confirm an extension of the U.S. trade truce, which President Donald Trump said would be renewed before its January 10 expiration.<br><br>Source: <a href="https://apnews.com/article/94e8982d64faf43f20c6ef1e95e9efc1">Associated Press</a></td>
+    <td width="50%"><strong>Google Labs opens Project Genie streams to signed-in viewers</strong><br><br>Google Labs says viewers can join a live session and help steer the generated world without an invite or paid subscription. Hosting a stream is available to Google AI Ultra subscribers.<br><br>Source: <a href="https://x.com/GoogleLabs/status/2131529602875174973">Google Labs</a></td>
+    <td width="50%"><strong>Brazil’s fiscal package puts a new levy on big tech</strong><br><br>Brazil’s Congress approved spending restraints as part of President Luiz Inácio Lula da Silva’s fiscal package. A separate revenue bill sent to Lula includes a 5% levy on large technology companies’ gross revenue.<br><br>Source: <a href="https://apnews.com/article/brazil-economy-markets-d9a2a06bfcf34df5585f93ddc763c89b">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Starlight and gravitational waves sharpen the picture of white dwarf pairs</strong><br><br>A preprint tested a joint analysis of simulated light curves and gravitational-wave signals from four known white dwarf binaries. Combining the signals improved estimates of distance and chirp mass for all four, suggesting a way to get more from future LISA observations.<br><br>Source: <a href="https://arxiv.org/abs/2612.16870">arXiv</a></td>
+    <td colspan="2"><strong>Bennu samples reveal phosphate chains</strong><br><br>Researchers found evidence of short phosphate chains in asteroid material returned by OSIRIS-REx. The finding gives scientists a new clue to where compounds involved in prebiotic chemistry can form.<br><br>Source: <a href="https://doi.org/10.1038/s41550-026-03037-8">Nature Astronomy</a></td>
   </tr>
 </table>
 
