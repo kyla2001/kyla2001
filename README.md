@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 106 - Sunday, December 13, 2026</sub>
+  <sub>Vol. 107 - Monday, December 14, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Cognition’s CEO recounts Devin’s first two years</strong><br><br>On No Priors, Scott Wu says Cognition went from its first dollar of revenue in September 2024 to a $1 billion annualized run rate in just under two years. He discusses what the company learned while building its coding agent.<br><br>Source: <a href="https://www.youtube.com/watch?v=K-7ml6dpVJo">No Priors</a></td>
-    <td width="50%"><strong>Sun Moon Lake gets a real-time browser recreation</strong><br><br>Designer Ryo Lu shared a WebGPU scene inspired by Taiwan’s Sun Moon Lake. He says he built it with GPT-6.3 Astra, and viewers can change the weather and hear the scene as it runs.<br><br>Source: <a href="https://x.com/ryolu_/status/2131953317786083708">Ryo Lu</a></td>
+    <td width="50%"><strong>Claude Design moves into Claude</strong><br><br>December 14 is the cutoff Anthropic announced for the standalone Claude Design site. Design is already available inside Claude on every plan, and Anthropic asks users to migrate design systems and save any standalone chats or comments they want to keep.<br><br>Source: <a href="https://claude.com/changelog/docs-slides-design-out-of-beta">Claude changelog</a></td>
+    <td width="50%"><strong>Replit’s CEO makes the case for AI-assisted software maintenance</strong><br><br>Amjad Masad argues that AI could lower the cost of maintaining old software, making upgrades more affordable for institutions that have long deferred them. His Semafor essay frames that as a potential benefit for defenders.<br><br>Source: <a href="https://x.com/amasad/status/2132195021084610570">Amjad Masad</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Canada and India wrap up free-trade talks</strong><br><br>Prime Ministers Mark Carney and Narendra Modi announced the conclusion of negotiations on a comprehensive trade agreement during Modi’s visit to Ottawa.<br><br>Source: <a href="https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister">Prime Minister of Canada</a></td>
-    <td width="50%"><strong>Geminid meteors reach their peak overnight</strong><br><br>NASA highlighted the annual Geminid shower, expected to peak overnight December 13–14. The meteors come from debris associated with asteroid 3200 Phaethon.<br><br>Source: <a href="https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/">NASA</a></td>
+    <td width="50%"><strong>Harvard’s computer science concentration shrinks as philosophy grows</strong><br><br>Zara Zhang highlighted Harvard Magazine’s report that computer science concentrators fell 25% between 2025 and 2026, citing Faculty of Arts and Sciences data. The magazine also reports renewed interest in philosophy.<br><br>Source: <a href="https://x.com/zarazhangrui/status/2132319249083588905">Zara Zhang</a> / <a href="https://www.harvardmagazine.com/humanities/harvard-philosophy-department-growth">Harvard Magazine</a></td>
+    <td width="50%"><strong>G20 opens in Florida with trade talks in focus</strong><br><br>World leaders gathered in the Miami area for the two-day summit. The White House expects President Donald Trump to announce a trade agreement with Vietnam during the meeting, ABC News reports.<br><br>Source: <a href="https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178">ABC News</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Restoring temperate rainforest could lower flood peaks</strong><br><br>A University of Leeds team modeled a river catchment in England’s Lake District. In its full-restoration scenario, peak river flow fell by up to 40%, with mosses and other vegetation intercepting more rainfall.<br><br>Source: <a href="https://www.leeds.ac.uk/news/article/6066/britains-lost-rainforests-could-dramatically-reduce-flooding">University of Leeds</a></td>
+    <td colspan="2"><strong>Fast rotation reshapes a star’s surface flows in simulations</strong><br><br>A preprint compares three-dimensional simulations of the Sun’s surface at different rotation rates. Weak rotation had little effect on convection, while faster rotation changed how horizontal flows varied with latitude and weakened some simulated oscillations.<br><br>Source: <a href="https://arxiv.org/abs/2612.18438">arXiv</a></td>
   </tr>
 </table>
 
