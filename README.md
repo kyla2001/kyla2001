@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 107 - Monday, December 14, 2026</sub>
+  <sub>Vol. 108 - Tuesday, December 15, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Claude Design moves into Claude</strong><br><br>December 14 is the cutoff Anthropic announced for the standalone Claude Design site. Design is already available inside Claude on every plan, and Anthropic asks users to migrate design systems and save any standalone chats or comments they want to keep.<br><br>Source: <a href="https://claude.com/changelog/docs-slides-design-out-of-beta">Claude changelog</a></td>
-    <td width="50%"><strong>Replit’s CEO makes the case for AI-assisted software maintenance</strong><br><br>Amjad Masad argues that AI could lower the cost of maintaining old software, making upgrades more affordable for institutions that have long deferred them. His Semafor essay frames that as a potential benefit for defenders.<br><br>Source: <a href="https://x.com/amasad/status/2132195021084610570">Amjad Masad</a></td>
+    <td width="50%"><strong>Google rolls out a Gemini agent for everyday errands</strong><br><br>Google’s Josh Woodward announced a free rollout in the United States, Canada, Australia and South Korea. The agent keeps quick questions and longer errands in one conversation, including tasks it can continue in the background.<br><br>Source: <a href="https://x.com/joshwoodward/status/2132521071551402326">Josh Woodward</a></td>
+    <td width="50%"><strong>Skydive brings voice control to ChatGPT on the Mac</strong><br><br>OpenAI’s new macOS feature lets users steer their computer by voice or text while ChatGPT works on screen. The rollout starts with eligible Pro and Business users.<br><br>Source: <a href="https://x.com/thsottiaux/status/2132558049995010532">Thibault Sottiaux</a> / <a href="https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315">OpenAI</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Harvard’s computer science concentration shrinks as philosophy grows</strong><br><br>Zara Zhang highlighted Harvard Magazine’s report that computer science concentrators fell 25% between 2025 and 2026, citing Faculty of Arts and Sciences data. The magazine also reports renewed interest in philosophy.<br><br>Source: <a href="https://x.com/zarazhangrui/status/2132319249083588905">Zara Zhang</a> / <a href="https://www.harvardmagazine.com/humanities/harvard-philosophy-department-growth">Harvard Magazine</a></td>
-    <td width="50%"><strong>G20 opens in Florida with trade talks in focus</strong><br><br>World leaders gathered in the Miami area for the two-day summit. The White House expects President Donald Trump to announce a trade agreement with Vietnam during the meeting, ABC News reports.<br><br>Source: <a href="https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178">ABC News</a></td>
+    <td width="50%"><strong>AI training data moves beyond static datasets</strong><br><br>Unsupervised Learning explores how synthetic examples and reinforcement learning are changing the data used to build models. The episode also considers what it means for companies to own the models they train.<br><br>Source: <a href="https://www.youtube.com/watch?v=dL4GstJ-s-Y">Unsupervised Learning</a></td>
+    <td width="50%"><strong>US and Vietnam mark the end of reciprocal trade talks</strong><br><br>Donald Trump and To Lam signed a joint statement on the sidelines of the G20 summit in Miami. The statement records the conclusion of negotiations on a reciprocal trade agreement.<br><br>Source: <a href="https://en.vietnamplus.vn/vietnam-us-sign-joint-statement-concluding-negotiations-on-reciprocal-trade-agreement-post357199.vnp">Vietnam News Agency</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Fast rotation reshapes a star’s surface flows in simulations</strong><br><br>A preprint compares three-dimensional simulations of the Sun’s surface at different rotation rates. Weak rotation had little effect on convection, while faster rotation changed how horizontal flows varied with latitude and weakened some simulated oscillations.<br><br>Source: <a href="https://arxiv.org/abs/2612.18438">arXiv</a></td>
+    <td colspan="2"><strong>A shift in tropical cloud timing can amplify warming</strong><br><br>Researchers found that some tropical storm clouds shift from day to night as the surface warms. Satellite observations and reanalysis data support the pattern, which lets the surface absorb more sunlight during the day.<br><br>Source: <a href="https://www.nature.com/articles/s41561-026-02153-4">Nature Geoscience</a></td>
   </tr>
 </table>
 
