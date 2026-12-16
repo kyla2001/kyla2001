@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 108 - Tuesday, December 15, 2026</sub>
+  <sub>Vol. 109 - Wednesday, December 16, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Google rolls out a Gemini agent for everyday errands</strong><br><br>Google’s Josh Woodward announced a free rollout in the United States, Canada, Australia and South Korea. The agent keeps quick questions and longer errands in one conversation, including tasks it can continue in the background.<br><br>Source: <a href="https://x.com/joshwoodward/status/2132521071551402326">Josh Woodward</a></td>
-    <td width="50%"><strong>Skydive brings voice control to ChatGPT on the Mac</strong><br><br>OpenAI’s new macOS feature lets users steer their computer by voice or text while ChatGPT works on screen. The rollout starts with eligible Pro and Business users.<br><br>Source: <a href="https://x.com/thsottiaux/status/2132558049995010532">Thibault Sottiaux</a> / <a href="https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315">OpenAI</a></td>
+    <td width="50%"><strong>Google turns music generation into track editing</strong><br><br>Lyria 4 is rolling out in Google Flow Music. Creators can replace individual stems, change genres, and revise lyrics without starting the entire track over.<br><br><a href="https://x.com/joshwoodward/status/2132899782121365980">Josh Woodward</a> / <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/">Google</a></td>
+    <td width="50%"><strong>Gemini Decision 2 evaluates documents, audio and video</strong><br><br>Google’s decision model can apply structured questions and scoring rubrics to multimodal inputs. Its API supports up to 256,000 tokens in one request, allowing teams to evaluate long documents and transcripts.<br><br><a href="https://x.com/joshwoodward/status/2132967719947633087">Josh Woodward</a> / <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Google</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>AI training data moves beyond static datasets</strong><br><br>Unsupervised Learning explores how synthetic examples and reinforcement learning are changing the data used to build models. The episode also considers what it means for companies to own the models they train.<br><br>Source: <a href="https://www.youtube.com/watch?v=dL4GstJ-s-Y">Unsupervised Learning</a></td>
-    <td width="50%"><strong>US and Vietnam mark the end of reciprocal trade talks</strong><br><br>Donald Trump and To Lam signed a joint statement on the sidelines of the G20 summit in Miami. The statement records the conclusion of negotiations on a reciprocal trade agreement.<br><br>Source: <a href="https://en.vietnamplus.vn/vietnam-us-sign-joint-statement-concluding-negotiations-on-reciprocal-trade-agreement-post357199.vnp">Vietnam News Agency</a></td>
+    <td width="50%"><strong>Harbor gives teams tools to build their own agent evaluations</strong><br><br>On Latent Space, Alex Shaw explains how Terminal-Bench led to Harbor. The framework lets teams define tasks, set up environments, and verify results for the kinds of work they actually need agents to do.<br><br><a href="https://www.youtube.com/watch?v=RCHv_id4yJU">Latent Space</a></td>
+    <td width="50%"><strong>Trump and Xi meet as the G20 wraps up</strong><br><br>Donald Trump and Xi Jinping met over a private dinner in the Miami area on Tuesday evening. The meeting was Trump’s final scheduled event at the G20 summit.<br><br><a href="https://apnews.com/article/f8d79142d5e13539b1661991a771e148">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>A shift in tropical cloud timing can amplify warming</strong><br><br>Researchers found that some tropical storm clouds shift from day to night as the surface warms. Satellite observations and reanalysis data support the pattern, which lets the surface absorb more sunlight during the day.<br><br>Source: <a href="https://www.nature.com/articles/s41561-026-02153-4">Nature Geoscience</a></td>
+    <td colspan="2"><strong>Earth’s ocean glint offers a clue for finding distant seas</strong><br><br>NASA’s APEX spacecraft measured reflected light from crescent Earth across visible and near-infrared wavelengths. The measurements show how sunlight reflecting off oceans can help researchers interpret spectra from distant planets.<br><br><a href="https://www.nature.com/articles/s41586-026-11395-6">Nature</a></td>
   </tr>
 </table>
 
