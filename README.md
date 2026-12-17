@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 109 - Wednesday, December 16, 2026</sub>
+  <sub>Vol. 110 - Thursday, December 17, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Google turns music generation into track editing</strong><br><br>Lyria 4 is rolling out in Google Flow Music. Creators can replace individual stems, change genres, and revise lyrics without starting the entire track over.<br><br><a href="https://x.com/joshwoodward/status/2132899782121365980">Josh Woodward</a> / <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/">Google</a></td>
-    <td width="50%"><strong>Gemini Decision 2 evaluates documents, audio and video</strong><br><br>Google’s decision model can apply structured questions and scoring rubrics to multimodal inputs. Its API supports up to 256,000 tokens in one request, allowing teams to evaluate long documents and transcripts.<br><br><a href="https://x.com/joshwoodward/status/2132967719947633087">Josh Woodward</a> / <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Google</a></td>
+    <td width="50%"><strong>Gemini users can make the agent their default</strong><br><br>Google’s Josh Woodward said users who have access to the Gemini agent can now make it their default. The setting follows the rollout of the agent for questions and background tasks.<br><br><a href="https://x.com/joshwoodward/status/2133435077417943283">Josh Woodward</a></td>
+    <td width="50%"><strong>Gemini Notebook adds music and more voices to audio summaries</strong><br><br>Google launched Immersive Audio Overviews in beta. The format adds music and sound effects and gives users control over the roles of up to 10 AI hosts.<br><br><a href="https://x.com/joshwoodward/status/2133262953063534669">Josh Woodward</a> / <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/">Google</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Harbor gives teams tools to build their own agent evaluations</strong><br><br>On Latent Space, Alex Shaw explains how Terminal-Bench led to Harbor. The framework lets teams define tasks, set up environments, and verify results for the kinds of work they actually need agents to do.<br><br><a href="https://www.youtube.com/watch?v=RCHv_id4yJU">Latent Space</a></td>
-    <td width="50%"><strong>Trump and Xi meet as the G20 wraps up</strong><br><br>Donald Trump and Xi Jinping met over a private dinner in the Miami area on Tuesday evening. The meeting was Trump’s final scheduled event at the G20 summit.<br><br><a href="https://apnews.com/article/f8d79142d5e13539b1661991a771e148">Associated Press</a></td>
+    <td width="50%"><strong>Vercel cuts build startup time with a Linux patch</strong><br><br>Vercel traced slow build-cache initialization to a kernel regression and submitted a fix upstream. It reports that builds now initialize 2.3 seconds faster on average and 14 seconds faster at the 99th percentile.<br><br><a href="https://x.com/rauchg/status/2133314906212745528">Guillermo Rauch</a> / <a href="https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization">Vercel</a></td>
+    <td width="50%"><strong>EU leaders welcome Zelenskyy to Brussels</strong><br><br>European Union leaders voiced support for Ukraine and discussed security guarantees and a possible €45 billion in additional EU funding for 2027.<br><br><a href="https://apnews.com/article/17f3e3d451d25f20d9a5e1d25f844dc5">Associated Press</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Earth’s ocean glint offers a clue for finding distant seas</strong><br><br>NASA’s APEX spacecraft measured reflected light from crescent Earth across visible and near-infrared wavelengths. The measurements show how sunlight reflecting off oceans can help researchers interpret spectra from distant planets.<br><br><a href="https://www.nature.com/articles/s41586-026-11395-6">Nature</a></td>
+    <td colspan="2"><strong>A five-core chip tackles optimization with oscillators</strong><br><br>Researchers built a CMOS chip with five independent Ising computing cores. In a benchmark, the chip solved a random 45-spin problem in about 0.3 milliseconds, illustrating how coupled oscillators can search for low-energy solutions.<br><br><a href="https://www.nature.com/articles/s41928-026-01744-8">Nature Electronics</a></td>
   </tr>
 </table>
 
