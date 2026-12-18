@@ -11,21 +11,21 @@
 <div align="center">
   <img src="assets/kyla_daily_header_classic_no_date.svg" alt="THE KYLA DAILY - AI, Technology, World Affairs, Policy, Research" width="100%" />
   <br />
-  <sub>Vol. 110 - Thursday, December 17, 2026</sub>
+  <sub>Vol. 111 - Friday, December 18, 2026</sub>
   <p></p>
 </div>
 
 <table align="center" width="88%">
   <tr>
-    <td width="50%"><strong>Gemini users can make the agent their default</strong><br><br>Google’s Josh Woodward said users who have access to the Gemini agent can now make it their default. The setting follows the rollout of the agent for questions and background tasks.<br><br><a href="https://x.com/joshwoodward/status/2133435077417943283">Josh Woodward</a></td>
-    <td width="50%"><strong>Gemini Notebook adds music and more voices to audio summaries</strong><br><br>Google launched Immersive Audio Overviews in beta. The format adds music and sound effects and gives users control over the roles of up to 10 AI hosts.<br><br><a href="https://x.com/joshwoodward/status/2133262953063534669">Josh Woodward</a> / <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/">Google</a></td>
+    <td width="50%"><strong>Thinking Machines previews an AI that works while you talk</strong><br><br>Inkling Interaction can listen, speak, and watch live video while it works. Thinking Machines Lab opened a free U.S. playground for adults and is previewing its API with a small group of design partners.<br><br><a href="https://x.com/swyx/status/2133743419722019090">Swyx</a> / <a href="https://thinkingmachines.ai/news/inkling-interaction/">Thinking Machines Lab</a></td>
+    <td width="50%"><strong>Google and Antler widen AI access for early-stage founders</strong><br><br>The multiyear partnership gives participating startups access to Google DeepMind models, early Gemini features, and technical office hours. Antler and Google aim to reach thousands of startups globally.<br><br><a href="https://x.com/joshwoodward/status/2133607757530136822">Josh Woodward</a> / <a href="https://www.antler.co/press-releases/antler-and-google-for-startups-partner-to-bring-frontier-ai-to-the-earliest-stage-startups">Antler</a></td>
   </tr>
   <tr>
-    <td width="50%"><strong>Vercel cuts build startup time with a Linux patch</strong><br><br>Vercel traced slow build-cache initialization to a kernel regression and submitted a fix upstream. It reports that builds now initialize 2.3 seconds faster on average and 14 seconds faster at the 99th percentile.<br><br><a href="https://x.com/rauchg/status/2133314906212745528">Guillermo Rauch</a> / <a href="https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization">Vercel</a></td>
-    <td width="50%"><strong>EU leaders welcome Zelenskyy to Brussels</strong><br><br>European Union leaders voiced support for Ukraine and discussed security guarantees and a possible €45 billion in additional EU funding for 2027.<br><br><a href="https://apnews.com/article/17f3e3d451d25f20d9a5e1d25f844dc5">Associated Press</a></td>
+    <td width="50%"><strong>LangChain asks who sets an agent’s spending limit</strong><br><br>On Latent Space, Harrison Chase and Julia Schottenstein discuss decisions teams face as agents take on more work, from who sets spending limits to when a proactive assistant should speak up in Slack.<br><br><a href="https://latent.space/p/langchain-agents/">Latent Space</a></td>
+    <td width="50%"><strong>EU opens the final two sets of Ukraine accession talks</strong><br><br>The EU and Ukraine opened negotiations covering green policy and sustainable connectivity, as well as resources, agriculture, and cohesion. Talks are now underway across all six thematic groups.<br><br><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/">Council of the European Union</a></td>
   </tr>
   <tr>
-    <td colspan="2"><strong>A five-core chip tackles optimization with oscillators</strong><br><br>Researchers built a CMOS chip with five independent Ising computing cores. In a benchmark, the chip solved a random 45-spin problem in about 0.3 milliseconds, illustrating how coupled oscillators can search for low-energy solutions.<br><br><a href="https://www.nature.com/articles/s41928-026-01744-8">Nature Electronics</a></td>
+    <td colspan="2"><strong>North Atlantic conditions help predict European summer climate</strong><br><br>In retrospective simulations, initializing a climate model with observed North Atlantic conditions improved its ability to reproduce long-term European summer patterns beyond the first decade.<br><br><a href="https://www.nature.com/articles/s41612-026-01623-1">npj Climate and Atmospheric Science</a></td>
   </tr>
 </table>
 
